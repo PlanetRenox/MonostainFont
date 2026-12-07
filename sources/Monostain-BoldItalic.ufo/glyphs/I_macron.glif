@@ -1,0 +1,38 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="Imacron" format="2">
+  <advance width="600"/>
+  <unicode hex="012A"/>
+  <anchor x="411" y="905" name="top"/>
+  <anchor x="252" y="0" name="bottom"/>
+  <anchor x="322" y="0" name="ogonek"/>
+  <outline>
+    <contour>
+      <point x="316" y="0" type="line"/>
+      <point x="317" y="6" type="line"/>
+      <point x="433" y="6" type="line"/>
+      <point x="453" y="122" type="line"/>
+      <point x="337" y="122" type="line"/>
+      <point x="423" y="608" type="line"/>
+      <point x="539" y="608" type="line"/>
+      <point x="559" y="724" type="line"/>
+      <point x="443" y="724" type="line"/>
+      <point x="444" y="730" type="line"/>
+      <point x="316" y="730" type="line"/>
+      <point x="315" y="724" type="line"/>
+      <point x="199" y="724" type="line"/>
+      <point x="179" y="608" type="line"/>
+      <point x="295" y="608" type="line"/>
+      <point x="209" y="122" type="line"/>
+      <point x="93" y="122" type="line"/>
+      <point x="73" y="6" type="line"/>
+      <point x="189" y="6" type="line"/>
+      <point x="188" y="0" type="line"/>
+    </contour>
+    <contour>
+      <point x="257" y="827" type="line"/>
+      <point x="537" y="827" type="line"/>
+      <point x="558" y="943" type="line"/>
+      <point x="278" y="943" type="line"/>
+    </contour>
+  </outline>
+</glyph>

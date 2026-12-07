@@ -1,0 +1,15 @@
+/dist/Monostain-Regular.woff2 /fonts/webfonts/Monostain-Regular.woff2 301
+/dist/Monostain-Bold.woff2 /fonts/webfonts/Monostain-Bold.woff2 301
+/dist/Monostain-Italic.woff2 /fonts/webfonts/Monostain-Italic.woff2 301
+/dist/Monostain-BoldItalic.woff2 /fonts/webfonts/Monostain-BoldItalic.woff2 301
+/dist/Monostain-Regular.ttf /fonts/ttf/Monostain-Regular.ttf 301
+/dist/Monostain-Bold.ttf /fonts/ttf/Monostain-Bold.ttf 301
+/dist/Monostain-Italic.ttf /fonts/ttf/Monostain-Italic.ttf 301
+/dist/Monostain-BoldItalic.ttf /fonts/ttf/Monostain-BoldItalic.ttf 301
+/dist/Monostain-Regular.otf /fonts/otf/Monostain-Regular.otf 301
+/dist/Monostain-Bold.otf /fonts/otf/Monostain-Bold.otf 301
+/dist/Monostain-Italic.otf /fonts/otf/Monostain-Italic.otf 301
+/dist/Monostain-BoldItalic.otf /fonts/otf/Monostain-BoldItalic.otf 301
+/dist/Monostain.zip https://github.com/PlanetRenox/MonostainFont/releases/latest/download/Monostain.zip 302
+/dist/chars.txt /documentation/chars.txt 301
+/docs/* /documentation/:splat 301

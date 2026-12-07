@@ -1,0 +1,17 @@
+languagesystem DFLT dflt;
+languagesystem latn dflt;
+
+@Above = [gravecomb acutecomb uni0302 tildecomb uni0304 uni0306 uni0307 uni0308 uni030A uni030B uni030C];
+@Below = [uni0326 uni0327 uni0328];
+
+lookup dotless {
+    sub i by dotlessi;
+    sub j by uni0237;
+    sub iogonek by iogonek.dotless;
+} dotless;
+
+# i, j and į lose their dot under an accent
+feature ccmp {
+    sub [i j iogonek]' lookup dotless @Above;
+    sub [i j]' lookup dotless @Below @Above;
+} ccmp;

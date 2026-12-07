@@ -1,0 +1,28 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="imacron" format="2">
+  <advance width="600"/>
+  <unicode hex="012B"/>
+  <anchor x="382" y="740" name="top"/>
+  <anchor x="252" y="0" name="bottom"/>
+  <anchor x="372" y="0" name="ogonek"/>
+  <outline>
+    <contour>
+      <point x="174" y="470" type="line"/>
+      <point x="294" y="470" type="line"/>
+      <point x="226" y="80" type="line"/>
+      <point x="66" y="80" type="line"/>
+      <point x="52" y="0" type="line"/>
+      <point x="452" y="0" type="line"/>
+      <point x="466" y="80" type="line"/>
+      <point x="306" y="80" type="line"/>
+      <point x="388" y="550" type="line"/>
+      <point x="188" y="550" type="line"/>
+    </contour>
+    <contour>
+      <point x="232" y="684" type="line"/>
+      <point x="512" y="684" type="line"/>
+      <point x="525" y="756" type="line"/>
+      <point x="245" y="756" type="line"/>
+    </contour>
+  </outline>
+</glyph>

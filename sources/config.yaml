@@ -1,0 +1,9 @@
+# gftools builder: the four UFOs are written by generate.py, one static font each
+sources:
+  - Monostain-Regular.ufo
+  - Monostain-Bold.ufo
+  - Monostain-Italic.ufo
+  - Monostain-BoldItalic.ufo
+familyName: Monostain
+buildVariable: false
+removeOutlineOverlaps: false  # each glyph is already one merged outline

@@ -1,0 +1,21 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="SF050000" format="2">
+  <advance width="600"/>
+  <unicode hex="253C"/>
+  <outline>
+    <contour>
+      <point x="0" y="306" type="line"/>
+      <point x="246" y="306" type="line"/>
+      <point x="246" y="-300" type="line"/>
+      <point x="354" y="-300" type="line"/>
+      <point x="354" y="306" type="line"/>
+      <point x="600" y="306" type="line"/>
+      <point x="600" y="414" type="line"/>
+      <point x="354" y="414" type="line"/>
+      <point x="354" y="1020" type="line"/>
+      <point x="246" y="1020" type="line"/>
+      <point x="246" y="414" type="line"/>
+      <point x="0" y="414" type="line"/>
+    </contour>
+  </outline>
+</glyph>

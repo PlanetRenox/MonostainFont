@@ -1,0 +1,28 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="yacute" format="2">
+  <advance width="600"/>
+  <unicode hex="00FD"/>
+  <anchor x="382" y="740" name="top"/>
+  <anchor x="252" y="0" name="bottom"/>
+  <anchor x="392" y="0" name="ogonek"/>
+  <outline>
+    <contour>
+      <point x="190" y="550" type="line"/>
+      <point x="50" y="550" type="line"/>
+      <point x="188" y="30" type="line"/>
+      <point x="107" y="-102" type="line"/>
+      <point x="19" y="-102" type="line"/>
+      <point x="-4" y="-230" type="line"/>
+      <point x="168" y="-230" type="line"/>
+      <point x="647" y="550" type="line"/>
+      <point x="507" y="550" type="line"/>
+      <point x="286" y="189" type="line"/>
+    </contour>
+    <contour>
+      <point x="355" y="618" type="line"/>
+      <point x="495" y="758" type="line"/>
+      <point x="419" y="832" type="line"/>
+      <point x="279" y="692" type="line"/>
+    </contour>
+  </outline>
+</glyph>

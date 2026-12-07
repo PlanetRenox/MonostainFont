@@ -1,1 +1,8 @@
 __pycache__/
+.venv/
+venv/
+out/
+build.stamp
+sources/build.ninja
+sources/.ninja_log
+.DS_Store

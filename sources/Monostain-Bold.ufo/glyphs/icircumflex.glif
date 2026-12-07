@@ -1,0 +1,31 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="icircumflex" format="2">
+  <advance width="600"/>
+  <unicode hex="00EE"/>
+  <anchor x="300" y="740" name="top"/>
+  <anchor x="300" y="0" name="bottom"/>
+  <anchor x="420" y="0" name="ogonek"/>
+  <outline>
+    <contour>
+      <point x="140" y="422" type="line"/>
+      <point x="236" y="422" type="line"/>
+      <point x="236" y="128" type="line"/>
+      <point x="100" y="128" type="line"/>
+      <point x="100" y="0" type="line"/>
+      <point x="500" y="0" type="line"/>
+      <point x="500" y="128" type="line"/>
+      <point x="364" y="128" type="line"/>
+      <point x="364" y="550" type="line"/>
+      <point x="140" y="550" type="line"/>
+    </contour>
+    <contour>
+      <point x="202" y="606" type="line"/>
+      <point x="300" y="711" type="line"/>
+      <point x="398" y="606" type="line"/>
+      <point x="482" y="684" type="line"/>
+      <point x="379" y="795" type="line"/>
+      <point x="221" y="795" type="line"/>
+      <point x="118" y="684" type="line"/>
+    </contour>
+  </outline>
+</glyph>

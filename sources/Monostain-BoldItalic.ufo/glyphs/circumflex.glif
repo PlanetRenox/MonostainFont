@@ -1,0 +1,19 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="circumflex" format="2">
+  <advance width="600"/>
+  <unicode hex="02C6"/>
+  <anchor x="382" y="740" name="top"/>
+  <anchor x="252" y="0" name="bottom"/>
+  <anchor x="392" y="0" name="ogonek"/>
+  <outline>
+    <contour>
+      <point x="260" y="606" type="line"/>
+      <point x="377" y="711" type="line"/>
+      <point x="456" y="606" type="line"/>
+      <point x="554" y="684" type="line"/>
+      <point x="470" y="795" type="line"/>
+      <point x="313" y="795" type="line"/>
+      <point x="190" y="684" type="line"/>
+    </contour>
+  </outline>
+</glyph>

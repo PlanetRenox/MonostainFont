@@ -1,0 +1,28 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="longs" format="2">
+  <advance width="600"/>
+  <unicode hex="017F"/>
+  <anchor x="423" y="970" name="top"/>
+  <anchor x="252" y="0" name="bottom"/>
+  <anchor x="392" y="0" name="ogonek"/>
+  <outline>
+    <contour>
+      <point x="242" y="0" type="line"/>
+      <point x="342" y="570" type="line" smooth="yes"/>
+      <point x="355" y="644"/>
+      <point x="388" y="668" type="qcurve" smooth="yes"/>
+      <point x="417" y="690"/>
+      <point x="483" y="690" type="qcurve" smooth="yes"/>
+      <point x="593" y="690" type="line"/>
+      <point x="607" y="770" type="line"/>
+      <point x="497" y="770" type="line" smooth="yes"/>
+      <point x="453" y="770"/>
+      <point x="419" y="762" type="qcurve" smooth="yes"/>
+      <point x="377" y="752"/>
+      <point x="346" y="730" type="qcurve" smooth="yes"/>
+      <point x="281" y="680"/>
+      <point x="262" y="570" type="qcurve" smooth="yes"/>
+      <point x="162" y="0" type="line"/>
+    </contour>
+  </outline>
+</glyph>

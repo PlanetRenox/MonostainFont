@@ -1,0 +1,19 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="caron" format="2">
+  <advance width="600"/>
+  <unicode hex="02C7"/>
+  <anchor x="382" y="740" name="top"/>
+  <anchor x="252" y="0" name="bottom"/>
+  <anchor x="392" y="0" name="ogonek"/>
+  <outline>
+    <contour>
+      <point x="221" y="770" type="line"/>
+      <point x="316" y="645" type="line"/>
+      <point x="414" y="645" type="line"/>
+      <point x="554" y="770" type="line"/>
+      <point x="510" y="820" type="line"/>
+      <point x="375" y="698" type="line"/>
+      <point x="282" y="820" type="line"/>
+    </contour>
+  </outline>
+</glyph>

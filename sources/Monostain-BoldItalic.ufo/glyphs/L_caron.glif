@@ -1,0 +1,28 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="Lcaron" format="2">
+  <advance width="600"/>
+  <unicode hex="013D"/>
+  <anchor x="378" y="715" name="top"/>
+  <anchor x="252" y="0" name="bottom"/>
+  <anchor x="392" y="0" name="ogonek"/>
+  <outline>
+    <contour>
+      <point x="140" y="0" type="line"/>
+      <point x="141" y="6" type="line"/>
+      <point x="488" y="6" type="line"/>
+      <point x="508" y="122" type="line"/>
+      <point x="161" y="122" type="line"/>
+      <point x="268" y="730" type="line"/>
+      <point x="140" y="730" type="line"/>
+      <point x="12" y="0" type="line"/>
+    </contour>
+    <contour>
+      <point x="417" y="555" type="line"/>
+      <point x="475" y="726" type="line"/>
+      <point x="423" y="735" type="line"/>
+      <point x="368" y="735" type="line"/>
+      <point x="309" y="564" type="line"/>
+      <point x="361" y="555" type="line"/>
+    </contour>
+  </outline>
+</glyph>

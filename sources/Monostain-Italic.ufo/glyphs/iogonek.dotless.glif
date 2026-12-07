@@ -1,0 +1,46 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="iogonek.dotless" format="2">
+  <advance width="600"/>
+  <anchor x="348" y="550" name="top"/>
+  <anchor x="252" y="0" name="bottom"/>
+  <anchor x="372" y="0" name="ogonek"/>
+  <outline>
+    <contour>
+      <point x="174" y="470" type="line"/>
+      <point x="294" y="470" type="line"/>
+      <point x="226" y="80" type="line"/>
+      <point x="66" y="80" type="line"/>
+      <point x="52" y="0" type="line"/>
+      <point x="290" y="0" type="line"/>
+      <point x="272" y="-15"/>
+      <point x="258" y="-33" type="qcurve" smooth="yes"/>
+      <point x="220" y="-80"/>
+      <point x="216" y="-128" type="qcurve" smooth="yes"/>
+      <point x="213" y="-160"/>
+      <point x="228" y="-182" type="qcurve" smooth="yes"/>
+      <point x="242" y="-204"/>
+      <point x="268" y="-213" type="qcurve" smooth="yes"/>
+      <point x="291" y="-221"/>
+      <point x="321" y="-219" type="qcurve" smooth="yes"/>
+      <point x="349" y="-217"/>
+      <point x="378" y="-205" type="qcurve"/>
+      <point x="363" y="-145" type="line"/>
+      <point x="344" y="-152"/>
+      <point x="327" y="-153" type="qcurve"/>
+      <point x="311" y="-155"/>
+      <point x="300" y="-151" type="qcurve" smooth="yes"/>
+      <point x="281" y="-144"/>
+      <point x="283" y="-121" type="qcurve" smooth="yes"/>
+      <point x="284" y="-96"/>
+      <point x="307" y="-68" type="qcurve" smooth="yes"/>
+      <point x="336" y="-33"/>
+      <point x="385" y="-9" type="qcurve"/>
+      <point x="382" y="0" type="line"/>
+      <point x="452" y="0" type="line"/>
+      <point x="466" y="80" type="line"/>
+      <point x="306" y="80" type="line"/>
+      <point x="388" y="550" type="line"/>
+      <point x="188" y="550" type="line"/>
+    </contour>
+  </outline>
+</glyph>

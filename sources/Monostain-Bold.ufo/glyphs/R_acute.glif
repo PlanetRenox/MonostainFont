@@ -1,0 +1,49 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="Racute" format="2">
+  <advance width="600"/>
+  <unicode hex="0154"/>
+  <anchor x="300" y="905" name="top"/>
+  <anchor x="300" y="0" name="bottom"/>
+  <anchor x="440" y="0" name="ogonek"/>
+  <outline>
+    <contour>
+      <point x="188" y="0" type="line"/>
+      <point x="188" y="266" type="line"/>
+      <point x="237" y="266" type="line"/>
+      <point x="422" y="0" type="line"/>
+      <point x="578" y="0" type="line"/>
+      <point x="385" y="277" type="line"/>
+      <point x="392" y="280"/>
+      <point x="400" y="282" type="qcurve"/>
+      <point x="443" y="299"/>
+      <point x="507" y="363"/>
+      <point x="524" y="406" type="qcurve" smooth="yes"/>
+      <point x="540" y="449"/>
+      <point x="540" y="547"/>
+      <point x="524" y="590" type="qcurve" smooth="yes"/>
+      <point x="507" y="633"/>
+      <point x="443" y="697"/>
+      <point x="400" y="714" type="qcurve" smooth="yes"/>
+      <point x="357" y="730"/>
+      <point x="308" y="730" type="qcurve" smooth="yes"/>
+      <point x="60" y="730" type="line"/>
+      <point x="60" y="0" type="line"/>
+    </contour>
+    <contour>
+      <point x="188" y="394" type="line"/>
+      <point x="188" y="602" type="line"/>
+      <point x="308" y="602" type="line" smooth="yes"/>
+      <point x="357" y="602"/>
+      <point x="412" y="547"/>
+      <point x="412" y="449"/>
+      <point x="357" y="394"/>
+      <point x="308" y="394" type="qcurve" smooth="yes"/>
+    </contour>
+    <contour>
+      <point x="295" y="783" type="line"/>
+      <point x="410" y="923" type="line"/>
+      <point x="320" y="997" type="line"/>
+      <point x="205" y="857" type="line"/>
+    </contour>
+  </outline>
+</glyph>

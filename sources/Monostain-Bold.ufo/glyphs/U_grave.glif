@@ -1,0 +1,42 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="Ugrave" format="2">
+  <advance width="600"/>
+  <unicode hex="00D9"/>
+  <anchor x="300" y="905" name="top"/>
+  <anchor x="300" y="0" name="bottom"/>
+  <anchor x="400" y="0" name="ogonek"/>
+  <outline>
+    <contour>
+      <point x="60" y="730" type="line"/>
+      <point x="60" y="230" type="line" smooth="yes"/>
+      <point x="60" y="179"/>
+      <point x="77" y="135" type="qcurve" smooth="yes"/>
+      <point x="94" y="90"/>
+      <point x="160" y="24"/>
+      <point x="205" y="7" type="qcurve" smooth="yes"/>
+      <point x="249" y="-10"/>
+      <point x="351" y="-10"/>
+      <point x="395" y="7" type="qcurve" smooth="yes"/>
+      <point x="440" y="24"/>
+      <point x="506" y="90"/>
+      <point x="523" y="135" type="qcurve" smooth="yes"/>
+      <point x="540" y="179"/>
+      <point x="540" y="230" type="qcurve" smooth="yes"/>
+      <point x="540" y="730" type="line"/>
+      <point x="412" y="730" type="line"/>
+      <point x="412" y="230" type="line" smooth="yes"/>
+      <point x="412" y="177"/>
+      <point x="353" y="118"/>
+      <point x="247" y="118"/>
+      <point x="188" y="177"/>
+      <point x="188" y="230" type="qcurve" smooth="yes"/>
+      <point x="188" y="730" type="line"/>
+    </contour>
+    <contour>
+      <point x="395" y="857" type="line"/>
+      <point x="280" y="997" type="line"/>
+      <point x="190" y="923" type="line"/>
+      <point x="305" y="783" type="line"/>
+    </contour>
+  </outline>
+</glyph>
