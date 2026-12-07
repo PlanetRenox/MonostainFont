@@ -1,7 +1,7 @@
 # Everything the build needs, pinned. To refresh: uv pip compile on fontmake, gftools, skia-pathops and ufoLib2.
 absl-py==2.5.1
 attrs==26.1.0
-axisregistry==0.4.20
+axisregistry==0.6.0
 beautifulsoup4==4.15.0
 booleanoperations==0.10.0
 brotli==1.2.1
