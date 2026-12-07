@@ -41,7 +41,7 @@ ninja==1.13.2
 openstep-plist==0.5.2
 opentype-sanitizer==9.2.0
 orjson==3.13.0
-packaging==26.3
+packaging==26.4
 picosvg==0.23.0
 pillow==13.0.0
 platformdirs==4.14.8
