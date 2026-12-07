@@ -19,23 +19,23 @@ To use Monostain in your project without downloading, import it via CDN:
 
     @font-face {
       font-family: "Monostain";
-      src: url("https://cdn.jsdelivr.net/gh/PlanetRenox/MonostainFont@2.0/fonts/webfonts/Monostain-Regular.woff2") format("woff2");
+      src: url("https://cdn.jsdelivr.net/gh/PlanetRenox/MonostainFont@1.1/fonts/webfonts/Monostain-Regular.woff2") format("woff2");
       font-weight: 400;
     }
     @font-face {
       font-family: "Monostain";
-      src: url("https://cdn.jsdelivr.net/gh/PlanetRenox/MonostainFont@2.0/fonts/webfonts/Monostain-Bold.woff2") format("woff2");
+      src: url("https://cdn.jsdelivr.net/gh/PlanetRenox/MonostainFont@1.1/fonts/webfonts/Monostain-Bold.woff2") format("woff2");
       font-weight: 700;
     }
     @font-face {
       font-family: "Monostain";
-      src: url("https://cdn.jsdelivr.net/gh/PlanetRenox/MonostainFont@2.0/fonts/webfonts/Monostain-Italic.woff2") format("woff2");
+      src: url("https://cdn.jsdelivr.net/gh/PlanetRenox/MonostainFont@1.1/fonts/webfonts/Monostain-Italic.woff2") format("woff2");
       font-weight: 400;
       font-style: italic;
     }
     @font-face {
       font-family: "Monostain";
-      src: url("https://cdn.jsdelivr.net/gh/PlanetRenox/MonostainFont@2.0/fonts/webfonts/Monostain-BoldItalic.woff2") format("woff2");
+      src: url("https://cdn.jsdelivr.net/gh/PlanetRenox/MonostainFont@1.1/fonts/webfonts/Monostain-BoldItalic.woff2") format("woff2");
       font-weight: 700;
       font-style: italic;
     }
@@ -64,7 +64,7 @@ The glyphs live in `sources/glyphs/`: `core.py` is the drawing kit, then `lower.
 
 ## Changelog
 
-**2.000**, 7 December 2026
+**1.100**, 7 December 2026
 
 - Licensed under the SIL Open Font License 1.1. Version 1.000 was released under CC0 and stays so.
 - 31 new characters: Ș ș Ț ț, Ẁ ẁ Ẃ ẃ Ẅ ẅ Ỳ ỳ, ẞ, ₹, the dotted circle ◌, 14 combining accents with mark positioning, and the line and paragraph separators. This completes Google Fonts' Latin Core set.

@@ -19,7 +19,7 @@ sys.path.insert(0, HERE)
 from glyphs.core import G, K, UPM, ADV, X, C, A, D, outline, rect
 from glyphs import lower, upper, figures, symbols, marks  # register glyphs
 
-MAJOR, MINOR = 2, 0  # Version 2.000
+MAJOR, MINOR = 1, 100  # Version 1.100
 ASC, DESC = 1020, -300
 SLANT = 10  # italic angle in degrees
 STYLES = [('Regular', 80, 0), ('Bold', 128, 0), ('Italic', 80, SLANT), ('Bold Italic', 128, SLANT)]
