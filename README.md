@@ -64,9 +64,13 @@ The glyphs live in `sources/glyphs/`: `core.py` is the drawing kit, then `lower.
 
 ## Changelog
 
+**1.101**, 1 January 2027
+
+- Back to CC0 1.0, public domain. The glyphs are the same as in 1.100, which was released under the SIL Open Font License 1.1.
+
 **1.100**, 7 December 2026
 
-- Licensed under the SIL Open Font License 1.1. Version 1.000 was released under CC0 and stays so.
+- Licensed under the SIL Open Font License 1.1.
 - 31 new characters: Ș ș Ț ț, Ẁ ẁ Ẃ ẃ Ẅ ẅ Ỳ ỳ, ẞ, ₹, the dotted circle ◌, 14 combining accents with mark positioning, and the line and paragraph separators. This completes Google Fonts' Latin Core set.
 - ď moved over, so its caron no longer runs into the stem. The two stems of the bold ¶ now join instead of leaving a hairline.
 - The soft hyphen is gone: breaking words is the text engine's job, and it draws the plain hyphen.
@@ -83,4 +87,4 @@ Designed and built by [Planet Renox](https://planetrenox.com/).
 
 ## License
 
-This Font Software is licensed under the SIL Open Font License, Version 1.1. This license is in this repo, [OFL.txt](OFL.txt), and is also available with a FAQ at https://openfontlicense.org.
+[CC0 1.0 Universal](LICENSE). Use it however you want, no attribution needed.

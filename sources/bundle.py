@@ -2,10 +2,10 @@
 import os, zipfile
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-files = sorted(f'fonts/{d}/{f}' for d in ('otf', 'ttf') for f in os.listdir(f'{ROOT}/fonts/{d}')) + ['OFL.txt']
+files = sorted(f'fonts/{d}/{f}' for d in ('otf', 'ttf') for f in os.listdir(f'{ROOT}/fonts/{d}')) + ['LICENSE']
 os.makedirs(f'{ROOT}/out', exist_ok=True)
 with zipfile.ZipFile(f'{ROOT}/out/Monostain.zip', 'w', zipfile.ZIP_DEFLATED) as z:
     for f in files:
-        i = zipfile.ZipInfo(f'Monostain/{os.path.basename(f)}', (2026, 12, 7, 0, 0, 0))
+        i = zipfile.ZipInfo(f'Monostain/{os.path.basename(f)}', (2027, 1, 1, 0, 0, 0))
         i.compress_type, i.external_attr = zipfile.ZIP_DEFLATED, 0o644 << 16
         z.writestr(i, open(f'{ROOT}/{f}', 'rb').read())

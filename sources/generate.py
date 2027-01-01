@@ -19,13 +19,13 @@ sys.path.insert(0, HERE)
 from glyphs.core import G, K, UPM, ADV, X, C, A, D, outline, rect
 from glyphs import lower, upper, figures, symbols, marks  # register glyphs
 
-MAJOR, MINOR = 1, 100  # Version 1.100
+MAJOR, MINOR = 1, 101  # Version 1.101
 ASC, DESC = 1020, -300
 SLANT = 10  # italic angle in degrees
 STYLES = [('Regular', 80, 0), ('Bold', 128, 0), ('Italic', 80, SLANT), ('Bold Italic', 128, SLANT)]
 URL = 'https://github.com/PlanetRenox/MonostainFont'
-COPYRIGHT = f'Copyright 2026 The Monostain Project Authors ({URL})'
-LICENSE = 'This Font Software is licensed under the SIL Open Font License, Version 1.1. This license is available with a FAQ at: https://openfontlicense.org'
+COPYRIGHT = 'Dedicated to the public domain by Planet Renox under CC0 1.0 Universal.'
+LICENSE = 'This font is dedicated to the public domain under CC0 1.0 Universal. You may use, modify and distribute it for any purpose without permission or attribution.'
 FEATURES = '''languagesystem DFLT dflt;
 languagesystem latn dflt;
 
@@ -131,7 +131,7 @@ def ufo(style, w, slant):
     i.familyName, i.styleName, i.styleMapFamilyName, i.styleMapStyleName = 'Monostain', style, 'Monostain', style.lower()
     i.versionMajor, i.versionMinor, i.unitsPerEm, i.italicAngle = MAJOR, MINOR, UPM, -slant
     i.ascender, i.descender, i.xHeight, i.capHeight = A, D, X, C
-    i.copyright, i.openTypeNameLicense, i.openTypeNameLicenseURL = COPYRIGHT, LICENSE, 'https://openfontlicense.org'
+    i.copyright, i.openTypeNameLicense, i.openTypeNameLicenseURL = COPYRIGHT, LICENSE, 'https://creativecommons.org/publicdomain/zero/1.0/'
     i.openTypeNameDesigner = i.openTypeNameManufacturer = 'Planet Renox'
     i.openTypeNameDesignerURL = i.openTypeNameManufacturerURL = URL
     i.openTypeNameDescription = 'Monostain is a programmatic monospace font from the Stain family.'
